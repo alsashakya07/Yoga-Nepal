@@ -1,0 +1,88 @@
+/* ==========================================================
+   NEPAL YOGA – responsive rules
+   ========================================================== */
+
+/* Laptop */
+@media (max-width: 1200px) {
+  .main-nav ul { gap: 22px; }
+  .practice-grid { grid-template-columns: repeat(2, 1fr); }
+  .practice-card .img-wrap { aspect-ratio: 4/3; }
+  .practice-card p { min-height: 0; }
+  .feature-grid { grid-template-columns: repeat(2, 1fr); gap: 40px 0; }
+  .feature:nth-child(3) { border-left: 0; padding-left: 0; }
+}
+
+/* Tablet: switch to hamburger navigation */
+@media (max-width: 1024px) {
+  :root { --header-h: 72px; }
+  .hamburger { display: block; }
+  .nav-book { display: none; }
+  .main-nav {
+    position: fixed; inset: var(--header-h) 0 auto 0; background: var(--ivory); color: var(--text);
+    padding: 12px 24px 32px; box-shadow: 0 30px 40px -30px rgba(0,0,0,.4);
+    transform: translateY(-12px); opacity: 0; visibility: hidden;
+    transition: opacity .35s var(--ease), transform .35s var(--ease), visibility .35s;
+    max-height: calc(100vh - var(--header-h)); overflow-y: auto;
+  }
+  body.menu-open .main-nav { opacity: 1; transform: none; visibility: visible; }
+  .main-nav ul { flex-direction: row; flex-wrap: wrap; gap: 8px; }
+  .main-nav li { border-bottom: 1px solid rgba(36,76,58,.12); }
+  .nav-link { display: block; padding: 16px 0; font-size: 1.05rem; }
+  .nav-link::after { display: none; }
+  .nav-link.active { color: #a87e47; }
+  .nav-book-mobile { display: inline-flex; width: 100%; margin-top: 22px; }
+
+  .about-grid { grid-template-columns: 1fr; }
+  .about-media { max-width: 560px; margin-inline: auto; width: 100%; }
+  .retreat-grid { grid-template-columns: repeat(2, 1fr); }
+  .retreat-grid .retreat-card:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
+  .retreat-grid .retreat-card:last-child .img-wrap { aspect-ratio: auto; min-height: 100%; }
+  .instructor-grid { grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .masonry { columns: 2; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* Mobile */
+@media (max-width: 720px) {
+  body { font-size: 16px; }
+  .container { width: min(1200px, 100% - 36px); }
+  .brand-name { font-size: 1.3rem; letter-spacing: .12em; }
+  .brand-icon { height: 38px; }
+  .brand-sub { font-size: .55rem; }
+
+  .hero { align-items: flex-end; padding-bottom: 110px; }
+  .hero h1 { max-width: 100%; }
+  .hero-lead { font-size: 1.02rem; }
+  .hero-actions .btn { flex: 1 1 100%; }
+  .hero-bg img { object-position: 68% center; }
+  .scroll-indicator { display: none; }
+
+  .about-main { width: 90%; }
+  .practice-grid { grid-template-columns: 1fr; gap: 36px; }
+  .practice-card .img-wrap { aspect-ratio: 4/3.4; }
+  .retreat-grid { grid-template-columns: 1fr; }
+  .retreat-grid .retreat-card:last-child { display: flex; }
+  .retreat-grid .retreat-card:last-child .img-wrap { aspect-ratio: 4/3; }
+  .card-actions .btn { flex: 1 1 100%; }
+  .feature-grid { grid-template-columns: 1fr; gap: 0; }
+  .feature, .feature:nth-child(3) { border-left: 0; padding: 28px 0; border-top: 1px solid rgba(196,154,98,.3); }
+  .feature:first-child { border-top: 0; padding-top: 0; }
+  .instructor-grid { grid-template-columns: 1fr; gap: 44px; }
+  .instructor .img-wrap { aspect-ratio: 4/4.2; }
+
+  .slider { padding: 0; }
+  .slider-btn { top: auto; bottom: -6px; width: 42px; height: 42px; }
+  .slider-prev { left: 4px; } .slider-next { right: 4px; }
+  .slider-dots { margin-top: 1.8rem; }
+
+  .masonry { column-gap: 12px; }
+  .masonry figure { margin-bottom: 12px; }
+  .cta .hero-actions .btn { flex: 1 1 100%; }
+  .footer-grid { grid-template-columns: 1fr; gap: 36px; }
+  .wa-float { right: 16px; bottom: 16px; width: 52px; height: 52px; }
+  .to-top { right: 20px; bottom: 80px; }
+}
+
+@media (max-width: 420px) {
+  .masonry { columns: 1; }
+}

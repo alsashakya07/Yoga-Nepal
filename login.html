@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nepal Yoga | Sign In</title>
+  <meta name="description" content="Sign in to your Nepal Yoga account.">
+  <meta name="theme-color" content="#244C3A">
+  <link rel="icon" href="assets/logo/nepal-yoga-icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/signin.css">
+</head>
+<body class="signin-page">
+  <main class="signin-wrap">
+    <div class="signin-card">
+      <div class="signin-brand">
+        <img src="assets/logo/nepal-yoga-icon.svg" alt="Nepal Yoga" class="signin-logo">
+        <span class="brand-name">Nepal Yoga</span>
+      </div>
+      <h1 class="signin-title">Welcome Back!</h1>
+      <p class="signin-sub">Sign in to continue your journey.</p>
+
+      <form id="signin-form" class="signin-form" novalidate>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <span class="error" id="email-error" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+            <button type="button" class="toggle-pw" id="toggle-pw" aria-label="Show password" aria-pressed="false">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <span class="error" id="password-error" aria-live="polite"></span>
+        </div>
+
+        <div class="row">
+          <label class="checkbox">
+            <input type="checkbox" id="remember" name="remember">
+            <span>Remember Me</span>
+          </label>
+          <a href="forgot-password.html" class="link">Forgot Password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary signin-btn" id="signin-btn">
+          <span class="btn-text">Sign In</span>
+          <span class="spinner" aria-hidden="true" hidden></span>
+        </button>
+
+        <p class="signin-foot">Don't have an account? <a href="signup.html" class="link">Sign Up</a></p>
+      </form>
+    </div>
+  </main>
+  <script src="js/signin.js"></script>
+</body>
+</html>
